@@ -1,5 +1,4 @@
 "use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let username = "Alice";
 //username=123;
 // loi :Type 'number' is not assignable to type 'string'.

@@ -1,5 +1,4 @@
 "use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let valueString = "banana";
 function removeDuplicateCharacters(valueString) {
     let result = "";

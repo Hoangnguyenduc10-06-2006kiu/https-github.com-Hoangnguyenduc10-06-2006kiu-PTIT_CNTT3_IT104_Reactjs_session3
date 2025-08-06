@@ -1,5 +1,4 @@
 "use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 // Khai báo biến với kiểu dữ liệu cụ thể
 let num1 = 20;
 let num2 = 5;
